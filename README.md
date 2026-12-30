@@ -15,7 +15,6 @@ Website: [workaholicdevelopers.com](https://workaholicdevelopers.com)
 | [Mailaholic](https://workaholicdevelopers.com/products/mailaholic) | Business email on your own domain, without Google or Microsoft. | [mailaholic.email](https://mailaholic.email) |
 | [Proctly](https://workaholicdevelopers.com/products/proctly) | Online exam proctoring that records every screen, the webcam and the room. | [proctly.com](https://proctly.com) |
 | [ChatOnTime](https://workaholicdevelopers.com/products/chatontime) | Live chat for your website, with a team inbox and AI replies. | [chatontime.com](https://chatontime.com) |
-| [Architect World](https://workaholicdevelopers.com/products/architectworld) | Studio management and a client portal for architects, with a directory of verified studios. | [thearchitectworld.com](https://thearchitectworld.com) |
 
 ClassTrack is engineered and scaled by Workaholic Developers and delivered across Canada by EduWeb Consulting. The repositories pinned below describe each product; their source code is private.
 
